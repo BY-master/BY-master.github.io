@@ -1,0 +1,33 @@
+body.is-page.page-20260704 img[alt^="20260704_"] {
+  width: 420px;
+  max-width: 100%;
+  height: auto;
+}
+
+body.is-page.page-20261218 img[alt^="20261218_"] {
+  width: 420px;
+  max-width: 100%;
+  height: auto;
+}
+
+body.is-page.page-20261219 img[alt^="20261219_"] {
+  width: 420px;
+  max-width: 100%;
+  height: auto;
+}
+
+body.is-section img[alt="20260704_1"],
+body.is-section img[alt="20261218_1"],
+body.is-section img[alt="20261219_1"] {
+  width: 420px;
+  max-width: 100%;
+  height: auto;
+}
+
+body.is-home img[alt="20260704_1"],
+body.is-home img[alt="20261218_1"],
+body.is-home img[alt="20261219_1"] {
+  width: 420px;
+  max-width: 100%;
+  height: auto;
+}

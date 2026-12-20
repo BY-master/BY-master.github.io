@@ -7313,6 +7313,81 @@ p code {
 .nested-links a {
   overflow-wrap: break-word;
 }
+body.is-home header.cover {
+  aspect-ratio: 4 / 1;
+  min-height: 240px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+}
+body.is-home header.cover > div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+body.is-home header.cover > div > div:last-child {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 0;
+  padding-bottom: 0;
+  transform: translateY(-50px);
+}
+body.is-home header.cover h1 {
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Helvetica Neue",
+    "Arial",
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "STHeiti",
+    "Microsoft YaHei",
+    "Microsoft JhengHei",
+    "Source Han Sans SC",
+    "Noto Sans CJK SC",
+    "Source Han Sans CN",
+    "Noto Sans SC",
+    "Source Han Sans TC",
+    "Noto Sans CJK TC",
+    "WenQuanYi Micro Hei",
+    SimSun,
+    sans-serif;
+  font-weight: bold;
+  color: #fff;
+  transform: translateY(-30px);
+}
+body.is-page.page-20260704 img[alt^="20260704_"] {
+  width: 420px;
+  max-width: 100%;
+  height: auto;
+}
+body.is-page.page-20261218 img[alt^="20261218_"] {
+  width: 420px;
+  max-width: 100%;
+  height: auto;
+}
+body.is-page.page-20261219 img[alt^="20261219_"] {
+  width: 420px;
+  max-width: 100%;
+  height: auto;
+}
+body.is-section img[alt="20260704_1"],
+body.is-section img[alt="20261218_1"],
+body.is-section img[alt="20261219_1"] {
+  width: 420px;
+  max-width: 100%;
+  height: auto;
+}
+body.is-home img[alt="20260704_1"],
+body.is-home img[alt="20261218_1"],
+body.is-home img[alt="20261219_1"] {
+  width: 420px;
+  max-width: 100%;
+  height: auto;
+}
 /*! TACHYONS v4.12.0 | http://tachyons.io */
 /*! normalize.css v8.0.0 | MIT License | github.com/necolas/normalize.css */
 /*# sourceMappingURL=main.css.map */
